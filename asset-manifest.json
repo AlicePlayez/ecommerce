@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/ecommerce/static/css/main.df57e3f5.css",
+    "main.js": "/ecommerce/static/js/main.48d2e900.js",
+    "static/js/453.f0289400.chunk.js": "/ecommerce/static/js/453.f0289400.chunk.js",
+    "static/media/bootstrap-icons.woff?": "/ecommerce/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/ecommerce/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "index.html": "/ecommerce/index.html",
+    "main.df57e3f5.css.map": "/ecommerce/static/css/main.df57e3f5.css.map",
+    "main.48d2e900.js.map": "/ecommerce/static/js/main.48d2e900.js.map",
+    "453.f0289400.chunk.js.map": "/ecommerce/static/js/453.f0289400.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df57e3f5.css",
+    "static/js/main.48d2e900.js"
+  ]
+}
